@@ -3,28 +3,42 @@
   <head>
     <meta charset="UTF-8" />
     <title>妙麗歲數計算機</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <div class="bg-overlay"></div>
+    <div class="app">
+      <header class="app-header">
+        <h1>妙麗歲數計算機</h1>
+        <p class="subtitle">根據生日計算妙麗的狗齡與人類年齡</p>
+      </header>
 
-    <main class="calculator-container">
-      <section class="calculator-card">
-        <h1 class="title">妙麗歲數計算機</h1>
+      <main class="card">
+        <!-- 生日輸入區塊 -->
+        <section class="input-section">
+          <label for="birthday" class="field-label">妙麗的生日</label>
+          <input type="date" id="birthday" class="date-input" />
 
-        <div class="form-group">
-          <label for="birthday">請輸入妙麗的生日</label>
-          <input type="date" id="birthday" />
-        </div>
+          <div class="button-row">
+            <button id="calcBtn" class="btn primary">開始計算</button>
+            <button id="resetBtn" class="btn secondary">清除紀錄</button>
+          </div>
+        </section>
 
-        <button id="calculateBtn" class="btn-primary">開始計算</button>
+        <!-- 結果區塊 -->
+        <section id="resultSection" class="result-section hidden">
+          <h2 class="result-title">計算結果</h2>
+          <p id="dogAgeText" class="result-line"></p>
+          <p id="humanAgeText" class="result-line"></p>
+          <p id="extraText" class="result-extra"></p>
+        </section>
 
-        <div id="result" class="result">
-          <!-- 計算結果會顯示在這裡 -->
-        </div>
-      </section>
-    </main>
+        <footer class="footer">
+          <small>※ 計算結果僅供參考，請以獸醫專業建議為主。</small>
+        </footer>
+      </main>
+    </div>
 
-    <script src="script.js"></script>
+    <script src="app.js"></script>
   </body>
 </html>
